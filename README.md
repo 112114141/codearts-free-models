@@ -1,6 +1,6 @@
 # CodeArts Free Models — Releases
 
-本仓库只存放 **CodeArts Free Models** 插件的构建产物（`*.zip` 与 `latest.json`），不包含源码。
+本仓库只存放 **CodeArts Free Models** 插件的构建产物（`*.zip`、`latest.json` 与安装器 exe），不包含源码。
 
 ## 下载与更新
 
@@ -13,5 +13,6 @@
 
 - `codearts-free-models-<version>.zip`：插件安装包（解压到 `~/.jiuwenswarm/application_plugins/codearts-free-models/`）
 - `latest.json`：版本清单（version / package_url / sha256 / notes / min_host_version）
+- `CodeArtsFreeModels-Setup-<version>.exe`：一键安装 / 卸载器（全新安装用）
 
 beta 版本不发布、不适配。
